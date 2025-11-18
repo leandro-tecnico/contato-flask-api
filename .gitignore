@@ -1,0 +1,38 @@
+# Ignorar arquivos de ambiente virtual
+venv/
+.env/
+.venv/
+
+# Ignorar arquivos de cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignorar arquivos de log
+*.log
+
+# Ignorar arquivos temporários
+*.tmp
+*.swp
+
+# Ignorar arquivos de configuração locais
+*.venv
+.venv.*
+
+# Ignorar arquivos de IDEs
+.vscode/
+.idea/
+
+# Ignorar arquivos de testes e cobertura
+.coverage
+htmlcov/
+*.cover
+*.py,cover
+.cache
+nosetests.xml
+coverage.xml
+
+# Ignorar pacotes instalados
+*.egg-info/
+dist/
+build/
